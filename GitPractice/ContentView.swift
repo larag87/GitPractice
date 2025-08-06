@@ -11,6 +11,11 @@ struct ContentView: View {
     var body: some View {
         VStack {
             Text("Change 1")
+            Text("Change 2!")
+                .font(.title)
+                .fontWeight(.semibold)
+                .foregroundColor(Color.orange)
+            
         }
         .padding()
     }
